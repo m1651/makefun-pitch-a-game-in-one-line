@@ -1,6 +1,6 @@
-[![Competition](https://img.shields.io/badge/competition-pitch--a--game--in--one--line-blue)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
-[![Rank](https://img.shields.io/badge/rank-unranked-lightgrey)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
-[![Reward](https://img.shields.io/badge/reward-%242-green)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+[![make.fun](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+[![Rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/m1651/makefun-pitch-a-game-in-one-line/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+[![Reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/m1651/makefun-pitch-a-game-in-one-line/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
 
 # DEAD LETTER — Pitch a Game in One Line
 
